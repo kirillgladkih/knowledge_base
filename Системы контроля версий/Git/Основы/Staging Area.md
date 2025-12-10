@@ -414,4 +414,3 @@ git update-index --no-assume-unchanged file.txt
 git ls-files -v | grep '^h'
 ```
 
-Staging Area - мощный инструмент для контроля того, что попадёт в коммит. Правильное использование staging позволяет создавать чистые, логически связанные коммиты.
